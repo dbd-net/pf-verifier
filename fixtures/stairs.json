@@ -1,0 +1,93 @@
+{
+ "gameId": "originals-stairs",
+ "status": "settled",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "c2e3ecaabeefa6573196daba981cba51368206b91881892c2b9449ade816687b",
+ "serverSeed": "stairs-vector-0",
+ "clientSeed": "vector-client",
+ "nonce": 0,
+ "multiplierBps": 11250,
+ "win": true,
+ "payoutUsd": "11.25",
+ "cursorEnd": 4,
+ "originals": {
+  "gameId": "originals-stairs",
+  "houseEdgeBps": 100,
+  "stakeUsd": "10.00",
+  "configVersion": 1,
+  "params": {
+   "difficulties": [
+    "easy",
+    "medium",
+    "hard",
+    "expert"
+   ],
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  }
+ },
+ "held": {
+  "gameId": "originals-stairs",
+  "roundId": "test-stairs",
+  "status": "settled",
+  "settleReason": "player",
+  "rules": {
+   "difficulties": [
+    "easy",
+    "medium",
+    "hard",
+    "expert"
+   ],
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  },
+  "setup": {
+   "difficulty": "easy"
+  },
+  "houseEdgeBps": 100,
+  "maxPayoutUsd": "10000.00",
+  "actions": [
+   {
+    "seq": 0,
+    "kind": "step",
+    "detail": {},
+    "actor": "player"
+   },
+   {
+    "seq": 1,
+    "kind": "step",
+    "detail": {},
+    "actor": "player"
+   },
+   {
+    "seq": 2,
+    "kind": "step",
+    "detail": {},
+    "actor": "player"
+   },
+   {
+    "seq": 3,
+    "kind": "cashout",
+    "detail": null,
+    "actor": "player"
+   }
+  ],
+  "view": {
+   "difficulty": "easy",
+   "lanes": 24,
+   "position": 3,
+   "hazardSlots": [
+    16
+   ]
+  },
+  "result": "cashout",
+  "multiplierBps": 11250,
+  "capped": false,
+  "paid": true,
+  "cursorEnd": 4,
+  "stakeUsd": "10.00",
+  "payoutUsd": "11.25",
+  "frames": null
+ },
+ "roundId": "test-stairs"
+}

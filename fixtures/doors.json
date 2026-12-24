@@ -1,0 +1,154 @@
+{
+ "gameId": "originals-doors",
+ "status": "settled",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "d520fc0c66cea21fa109479e9f8f33a2c20eabdd489e62db082dc785922574fc",
+ "serverSeed": "doors-vector-3",
+ "clientSeed": "vector-client",
+ "nonce": 0,
+ "multiplierBps": 31288,
+ "win": true,
+ "payoutUsd": "31.28",
+ "cursorEnd": 36,
+ "originals": {
+  "gameId": "originals-doors",
+  "houseEdgeBps": 100,
+  "stakeUsd": "10.00",
+  "configVersion": 1,
+  "params": {
+   "difficulties": [
+    "easy",
+    "medium",
+    "hard",
+    "expert",
+    "master"
+   ],
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  }
+ },
+ "held": {
+  "gameId": "originals-doors",
+  "roundId": "test-doors",
+  "status": "settled",
+  "settleReason": "player",
+  "rules": {
+   "difficulties": [
+    "easy",
+    "medium",
+    "hard",
+    "expert",
+    "master"
+   ],
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  },
+  "setup": {
+   "difficulty": "easy"
+  },
+  "houseEdgeBps": 100,
+  "maxPayoutUsd": "10000.00",
+  "actions": [
+   {
+    "seq": 0,
+    "kind": "step",
+    "detail": {
+     "door": 0
+    },
+    "actor": "player"
+   },
+   {
+    "seq": 1,
+    "kind": "step",
+    "detail": {
+     "door": 1
+    },
+    "actor": "player"
+   },
+   {
+    "seq": 2,
+    "kind": "step",
+    "detail": {
+     "door": 0
+    },
+    "actor": "player"
+   },
+   {
+    "seq": 3,
+    "kind": "step",
+    "detail": {
+     "door": 1
+    },
+    "actor": "player"
+   },
+   {
+    "seq": 4,
+    "kind": "cashout",
+    "detail": null,
+    "actor": "player"
+   }
+  ],
+  "view": {
+   "difficulty": "easy",
+   "doors": 4,
+   "safe": 3,
+   "rows": 9,
+   "picks": [
+    {
+     "row": 0,
+     "door": 0
+    },
+    {
+     "row": 1,
+     "door": 1
+    },
+    {
+     "row": 2,
+     "door": 0
+    },
+    {
+     "row": 3,
+     "door": 1
+    }
+   ],
+   "hazardRows": [
+    [
+     2
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  "result": "cashout",
+  "multiplierBps": 31288,
+  "capped": false,
+  "paid": true,
+  "cursorEnd": 36,
+  "stakeUsd": "10.00",
+  "payoutUsd": "31.28",
+  "frames": null
+ },
+ "roundId": "test-doors"
+}

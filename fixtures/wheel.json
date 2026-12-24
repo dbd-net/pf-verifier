@@ -1,0 +1,32 @@
+{
+ "gameId": "originals-wheel",
+ "status": "settled",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "72a325a263f85005b9ea02c38b0f7798ffc1a3ecbfb149f90cf28e218928102e",
+ "serverSeed": "wheel-vector-0-0",
+ "clientSeed": "vector-client",
+ "nonce": 0,
+ "multiplierBps": 12000,
+ "win": true,
+ "ticket": 8,
+ "payoutUsd": "12.00",
+ "originals": {
+  "gameId": "originals-wheel",
+  "houseEdgeBps": 100,
+  "stakeUsd": "10.00",
+  "configVersion": 1,
+  "params": {
+   "bet": {
+    "risk": "low",
+    "segments": 10
+   },
+   "result": {
+    "risk": "low",
+    "segments": 10,
+    "segment": 8,
+    "multiplierBps": 12000
+   }
+  }
+ },
+ "roundId": "test-wheel"
+}

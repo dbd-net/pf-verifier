@@ -1,0 +1,313 @@
+{
+ "roundId": "test-mines",
+ "gameId": "originals-mines",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "61be74340cae1d16a1bcc697b12e64b7aeb5150691c99ab0b0fecd0e970356a8",
+ "serverSeed": "a11ce5a11ce5a11ce5a11ce5a11ce5a11ce5a11ce5a11ce5a11ce5a11ce5beef",
+ "clientSeed": "golden-mines",
+ "nonce": 0,
+ "boxVersion": null,
+ "dice": null,
+ "plinko": null,
+ "crash": null,
+ "itemId": null,
+ "ticket": null,
+ "bucket": null,
+ "status": "settled",
+ "cursorEnd": 12,
+ "multiplierBps": 19973,
+ "win": true,
+ "payoutUsd": "19.97",
+ "originals": {
+  "gameId": "originals-mines",
+  "houseEdgeBps": 100,
+  "stakeUsd": "10.00",
+  "configVersion": 1,
+  "params": {
+   "grid": 25,
+   "maxMines": 24,
+   "minMines": 1,
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  }
+ },
+ "blackjack": null,
+ "mines": {
+  "roundId": "<uuid-2>",
+  "status": "settled",
+  "settleReason": "player",
+  "rules": {
+   "grid": 25,
+   "maxMines": 24,
+   "minMines": 1,
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  },
+  "mines": 3,
+  "maxPayoutUsd": "10000.00",
+  "picks": [
+   {
+    "seq": 0,
+    "tile": 0,
+    "gem": true,
+    "actor": "player"
+   },
+   {
+    "seq": 1,
+    "tile": 1,
+    "gem": true,
+    "actor": "player"
+   },
+   {
+    "seq": 2,
+    "tile": 2,
+    "gem": true,
+    "actor": "player"
+   },
+   {
+    "seq": 3,
+    "tile": 3,
+    "gem": true,
+    "actor": "player"
+   },
+   {
+    "seq": 4,
+    "tile": 4,
+    "gem": true,
+    "actor": "player"
+   }
+  ],
+  "mineTiles": [
+   13,
+   17,
+   20
+  ],
+  "gems": 5,
+  "result": "cashout",
+  "multiplierBps": 19973,
+  "capped": false,
+  "paid": true,
+  "stakeUsd": "10.00",
+  "payoutUsd": "19.97",
+  "frames": [
+   {
+    "actionSeq": null,
+    "actionKind": null,
+    "picks": [],
+    "gems": 0,
+    "current": null,
+    "next": {
+     "multiplierBps": 11250,
+     "payoutUsd": "11.25",
+     "capped": false
+    },
+    "capReachedAtGem": 22,
+    "result": null,
+    "mineTiles": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 0,
+    "actionKind": "reveal",
+    "picks": [
+     {
+      "tile": 0,
+      "gem": true
+     }
+    ],
+    "gems": 1,
+    "current": {
+     "multiplierBps": 11250,
+     "payoutUsd": "11.25"
+    },
+    "next": {
+     "multiplierBps": 12857,
+     "payoutUsd": "12.85",
+     "capped": false
+    },
+    "capReachedAtGem": 22,
+    "result": null,
+    "mineTiles": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 1,
+    "actionKind": "reveal",
+    "picks": [
+     {
+      "tile": 0,
+      "gem": true
+     },
+     {
+      "tile": 1,
+      "gem": true
+     }
+    ],
+    "gems": 2,
+    "current": {
+     "multiplierBps": 12857,
+     "payoutUsd": "12.85"
+    },
+    "next": {
+     "multiplierBps": 14785,
+     "payoutUsd": "14.78",
+     "capped": false
+    },
+    "capReachedAtGem": 22,
+    "result": null,
+    "mineTiles": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 2,
+    "actionKind": "reveal",
+    "picks": [
+     {
+      "tile": 0,
+      "gem": true
+     },
+     {
+      "tile": 1,
+      "gem": true
+     },
+     {
+      "tile": 2,
+      "gem": true
+     }
+    ],
+    "gems": 3,
+    "current": {
+     "multiplierBps": 14785,
+     "payoutUsd": "14.78"
+    },
+    "next": {
+     "multiplierBps": 17120,
+     "payoutUsd": "17.12",
+     "capped": false
+    },
+    "capReachedAtGem": 22,
+    "result": null,
+    "mineTiles": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 3,
+    "actionKind": "reveal",
+    "picks": [
+     {
+      "tile": 0,
+      "gem": true
+     },
+     {
+      "tile": 1,
+      "gem": true
+     },
+     {
+      "tile": 2,
+      "gem": true
+     },
+     {
+      "tile": 3,
+      "gem": true
+     }
+    ],
+    "gems": 4,
+    "current": {
+     "multiplierBps": 17120,
+     "payoutUsd": "17.12"
+    },
+    "next": {
+     "multiplierBps": 19973,
+     "payoutUsd": "19.97",
+     "capped": false
+    },
+    "capReachedAtGem": 22,
+    "result": null,
+    "mineTiles": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 4,
+    "actionKind": "reveal",
+    "picks": [
+     {
+      "tile": 0,
+      "gem": true
+     },
+     {
+      "tile": 1,
+      "gem": true
+     },
+     {
+      "tile": 2,
+      "gem": true
+     },
+     {
+      "tile": 3,
+      "gem": true
+     },
+     {
+      "tile": 4,
+      "gem": true
+     }
+    ],
+    "gems": 5,
+    "current": {
+     "multiplierBps": 19973,
+     "payoutUsd": "19.97"
+    },
+    "next": {
+     "multiplierBps": 23498,
+     "payoutUsd": "23.49",
+     "capped": false
+    },
+    "capReachedAtGem": 22,
+    "result": null,
+    "mineTiles": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 5,
+    "actionKind": "cashout",
+    "picks": [
+     {
+      "tile": 0,
+      "gem": true
+     },
+     {
+      "tile": 1,
+      "gem": true
+     },
+     {
+      "tile": 2,
+      "gem": true
+     },
+     {
+      "tile": 3,
+      "gem": true
+     },
+     {
+      "tile": 4,
+      "gem": true
+     }
+    ],
+    "gems": 5,
+    "current": null,
+    "next": null,
+    "capReachedAtGem": 22,
+    "result": "cashout",
+    "mineTiles": [
+     13,
+     17,
+     20
+    ],
+    "payoutUsd": "19.97"
+   }
+  ]
+ },
+ "threeCardPoker": null,
+ "held": null,
+ "table": null,
+ "hand": null,
+ "discountUsd": "0.00"
+}

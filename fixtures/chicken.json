@@ -1,0 +1,210 @@
+{
+ "roundId": "test-chicken",
+ "gameId": "originals-chicken",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "33a6abe7e8aceb79db0b4c8136ac59aa66066fde5f9b50894a5aa49bbd0690ca",
+ "serverSeed": "f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2",
+ "clientSeed": "chicken-seed-0",
+ "nonce": 0,
+ "boxVersion": null,
+ "dice": null,
+ "plinko": null,
+ "crash": null,
+ "itemId": null,
+ "ticket": null,
+ "bucket": null,
+ "status": "settled",
+ "cursorEnd": 4,
+ "multiplierBps": 11647,
+ "win": true,
+ "payoutUsd": "11.64",
+ "originals": {
+  "gameId": "originals-chicken",
+  "houseEdgeBps": 100,
+  "stakeUsd": "10.00",
+  "configVersion": 1,
+  "params": {
+   "difficulties": [
+    "easy",
+    "medium",
+    "hard",
+    "expert"
+   ],
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  }
+ },
+ "blackjack": null,
+ "mines": null,
+ "threeCardPoker": null,
+ "held": {
+  "gameId": "originals-chicken",
+  "roundId": "<uuid-2>",
+  "status": "settled",
+  "settleReason": "player",
+  "rules": {
+   "difficulties": [
+    "easy",
+    "medium",
+    "hard",
+    "expert"
+   ],
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  },
+  "setup": {
+   "difficulty": "easy"
+  },
+  "houseEdgeBps": 100,
+  "maxPayoutUsd": "10000.00",
+  "actions": [
+   {
+    "seq": 0,
+    "kind": "step",
+    "detail": {},
+    "actor": "player"
+   },
+   {
+    "seq": 1,
+    "kind": "step",
+    "detail": {},
+    "actor": "player"
+   },
+   {
+    "seq": 2,
+    "kind": "step",
+    "detail": {},
+    "actor": "player"
+   },
+   {
+    "seq": 3,
+    "kind": "cashout",
+    "detail": null,
+    "actor": "player"
+   }
+  ],
+  "view": {
+   "difficulty": "easy",
+   "lanes": 19,
+   "position": 3,
+   "hazardSlots": [
+    7
+   ]
+  },
+  "result": "cashout",
+  "multiplierBps": 11647,
+  "capped": false,
+  "paid": true,
+  "stakeUsd": "10.00",
+  "payoutUsd": "11.64",
+  "cursorEnd": 4,
+  "frames": [
+   {
+    "actionSeq": null,
+    "actionKind": null,
+    "steps": 0,
+    "current": null,
+    "next": {
+     "multiplierBps": 10421,
+     "payoutUsd": "10.42",
+     "capped": false
+    },
+    "capReachedAtStep": null,
+    "view": {
+     "difficulty": "easy",
+     "lanes": 19,
+     "position": 0
+    },
+    "result": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 0,
+    "actionKind": "step",
+    "steps": 1,
+    "current": {
+     "multiplierBps": 10421,
+     "payoutUsd": "10.42"
+    },
+    "next": {
+     "multiplierBps": 11000,
+     "payoutUsd": "11.00",
+     "capped": false
+    },
+    "capReachedAtStep": null,
+    "view": {
+     "difficulty": "easy",
+     "lanes": 19,
+     "position": 1
+    },
+    "result": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 1,
+    "actionKind": "step",
+    "steps": 2,
+    "current": {
+     "multiplierBps": 11000,
+     "payoutUsd": "11.00"
+    },
+    "next": {
+     "multiplierBps": 11647,
+     "payoutUsd": "11.64",
+     "capped": false
+    },
+    "capReachedAtStep": null,
+    "view": {
+     "difficulty": "easy",
+     "lanes": 19,
+     "position": 2
+    },
+    "result": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 2,
+    "actionKind": "step",
+    "steps": 3,
+    "current": {
+     "multiplierBps": 11647,
+     "payoutUsd": "11.64"
+    },
+    "next": {
+     "multiplierBps": 12375,
+     "payoutUsd": "12.37",
+     "capped": false
+    },
+    "capReachedAtStep": null,
+    "view": {
+     "difficulty": "easy",
+     "lanes": 19,
+     "position": 3
+    },
+    "result": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 3,
+    "actionKind": "cashout",
+    "steps": 3,
+    "current": null,
+    "next": null,
+    "capReachedAtStep": null,
+    "view": {
+     "difficulty": "easy",
+     "lanes": 19,
+     "position": 3,
+     "hazardSlots": [
+      7
+     ]
+    },
+    "result": "cashout",
+    "payoutUsd": "11.64"
+   }
+  ]
+ },
+ "table": null,
+ "hand": null,
+ "discountUsd": "0.00"
+}

@@ -1,0 +1,33 @@
+{
+ "gameId": "originals-plinko",
+ "status": "settled",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "3f31460b90edf72f47a9dc3448fa30f427df7de71c10c7fb88db6c6024f3ed46",
+ "serverSeed": "plinko-vector-0-0",
+ "clientSeed": "vector-client",
+ "nonce": 0,
+ "multiplierBps": 11000,
+ "win": true,
+ "ticket": 63,
+ "payoutUsd": "11.00",
+ "originals": {
+  "gameId": "originals-plinko",
+  "houseEdgeBps": 83,
+  "stakeUsd": "10.00",
+  "configVersion": 1,
+  "params": {
+   "bet": {
+    "rows": 8,
+    "risk": "low"
+   },
+   "result": {
+    "rows": 8,
+    "risk": "low",
+    "bucket": 6,
+    "pathBits": 63,
+    "multiplierBps": 11000
+   }
+  }
+ },
+ "roundId": "test-plinko"
+}

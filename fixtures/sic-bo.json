@@ -1,0 +1,65 @@
+{
+ "roundId": "test-sic-bo",
+ "gameId": "originals-sic-bo",
+ "status": "settled",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "da74e9c0f5432ac713460b335023059f501d29f8ce51cfcd7e4df2a35c1e5b5d",
+ "serverSeed": "c0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffee1234",
+ "clientSeed": "golden-sic-bo",
+ "nonce": 0,
+ "cursorEnd": 12,
+ "ticket": 150,
+ "win": true,
+ "bucket": null,
+ "multiplierBps": 20000,
+ "payoutUsd": "2.00",
+ "crash": null,
+ "originals": {
+  "gameId": "originals-sic-bo",
+  "houseEdgeBps": 278,
+  "stakeUsd": "1.00",
+  "configVersion": 1,
+  "params": {
+   "layout": "sic-bo-standard"
+  }
+ },
+ "blackjack": null,
+ "mines": null,
+ "threeCardPoker": null,
+ "held": null,
+ "table": {
+  "gameId": "originals-sic-bo",
+  "layout": "sic-bo-standard",
+  "limits": {
+   "minSpotStakeUsd": "0.10",
+   "maxRoundStakeUsd": "1000.00",
+   "maxPayoutUsd": "10000.00"
+  },
+  "result": {
+   "dice": [
+    5,
+    2,
+    1
+   ],
+   "total": 8,
+   "triple": false
+  },
+  "spots": [
+   {
+    "spot": "small",
+    "stakeUsd": "1.00",
+    "won": true,
+    "returnUsd": "2.00"
+   }
+  ],
+  "totalStakeUsd": "1.00",
+  "worstCaseUsd": "2.00",
+  "totalReturnUsd": "2.00"
+ },
+ "hand": null,
+ "boxVersion": null,
+ "dice": null,
+ "plinko": null,
+ "itemId": null,
+ "discountUsd": "0.00"
+}

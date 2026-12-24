@@ -1,0 +1,952 @@
+{
+ "roundId": "test-blackjack",
+ "gameId": "originals-bj-vegas-strip",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "86b619f3a5c4dab8a7d15d98bd31b9460b70b775a91cc6b9ac110a33344ab98d",
+ "serverSeed": "b1ac0ac0b1ac0ac0b1ac0ac0b1ac0ac0b1ac0ac0b1ac0ac0b1ac0ac0b1ac0ac0",
+ "clientSeed": "bj8",
+ "nonce": 0,
+ "boxVersion": null,
+ "dice": null,
+ "plinko": null,
+ "crash": null,
+ "itemId": null,
+ "ticket": null,
+ "bucket": null,
+ "status": "settled",
+ "cursorEnd": 1244,
+ "multiplierBps": 6666,
+ "win": false,
+ "payoutUsd": "20.00",
+ "originals": {
+  "gameId": "originals-bj-vegas-strip",
+  "houseEdgeBps": 37,
+  "stakeUsd": "10.00",
+  "configVersion": 1,
+  "params": {
+   "deck": {
+    "kind": "shoe",
+    "cards": "standard",
+    "decks": 6
+   },
+   "ties": "push",
+   "switch": false,
+   "bonuses": "none",
+   "variant": "vegas-strip",
+   "doubleOn": "any-two",
+   "holeCard": "peek",
+   "maxHands": 4,
+   "insurance": true,
+   "surrender": "late",
+   "resplitAces": false,
+   "hitSplitAces": false,
+   "rulesVersion": 1,
+   "blackjackPays": {
+    "den": 2,
+    "num": 3
+   },
+   "insurancePays": {
+    "den": 1,
+    "num": 2
+   },
+   "dealer22Pushes": false,
+   "dealerHitsSoft17": false,
+   "doubleAfterSplit": true,
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200,
+   "playerTwentyOneWins": false
+  }
+ },
+ "blackjack": {
+  "handId": "<uuid-2>",
+  "status": "settled",
+  "settleReason": "player",
+  "rules": {
+   "deck": {
+    "kind": "shoe",
+    "cards": "standard",
+    "decks": 6
+   },
+   "ties": "push",
+   "switch": false,
+   "bonuses": "none",
+   "variant": "vegas-strip",
+   "doubleOn": "any-two",
+   "holeCard": "peek",
+   "maxHands": 4,
+   "insurance": true,
+   "surrender": "late",
+   "resplitAces": false,
+   "hitSplitAces": false,
+   "rulesVersion": 1,
+   "blackjackPays": {
+    "den": 2,
+    "num": 3
+   },
+   "insurancePays": {
+    "den": 1,
+    "num": 2
+   },
+   "dealer22Pushes": false,
+   "dealerHitsSoft17": false,
+   "doubleAfterSplit": true,
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200,
+   "playerTwentyOneWins": false
+  },
+  "shoe": {
+   "kind": "shoe",
+   "decks": 6,
+   "cards": "standard",
+   "order": [
+    59,
+    102,
+    241,
+    239,
+    121,
+    60,
+    125,
+    246,
+    100,
+    25,
+    111,
+    266,
+    229,
+    219,
+    130,
+    77,
+    170,
+    306,
+    35,
+    92,
+    95,
+    136,
+    68,
+    13,
+    301,
+    236,
+    24,
+    45,
+    133,
+    250,
+    252,
+    69,
+    191,
+    28,
+    223,
+    87,
+    233,
+    222,
+    276,
+    39,
+    282,
+    184,
+    80,
+    90,
+    52,
+    242,
+    285,
+    113,
+    107,
+    307,
+    174,
+    105,
+    134,
+    232,
+    228,
+    180,
+    11,
+    63,
+    148,
+    141,
+    248,
+    253,
+    129,
+    135,
+    99,
+    62,
+    78,
+    16,
+    75,
+    281,
+    50,
+    167,
+    46,
+    32,
+    42,
+    309,
+    36,
+    195,
+    1,
+    256,
+    280,
+    274,
+    97,
+    71,
+    108,
+    231,
+    48,
+    186,
+    64,
+    271,
+    142,
+    270,
+    38,
+    37,
+    188,
+    210,
+    273,
+    131,
+    208,
+    199,
+    112,
+    244,
+    202,
+    182,
+    89,
+    123,
+    303,
+    292,
+    213,
+    291,
+    153,
+    143,
+    275,
+    53,
+    179,
+    220,
+    158,
+    115,
+    203,
+    57,
+    162,
+    165,
+    56,
+    176,
+    168,
+    175,
+    41,
+    109,
+    278,
+    258,
+    139,
+    150,
+    269,
+    238,
+    166,
+    207,
+    197,
+    154,
+    300,
+    103,
+    85,
+    44,
+    221,
+    212,
+    289,
+    21,
+    198,
+    55,
+    34,
+    178,
+    152,
+    30,
+    283,
+    83,
+    54,
+    279,
+    70,
+    14,
+    144,
+    157,
+    277,
+    260,
+    66,
+    263,
+    137,
+    211,
+    205,
+    185,
+    155,
+    302,
+    215,
+    17,
+    290,
+    237,
+    0,
+    138,
+    79,
+    209,
+    81,
+    15,
+    8,
+    33,
+    298,
+    12,
+    114,
+    67,
+    29,
+    272,
+    255,
+    151,
+    76,
+    51,
+    310,
+    214,
+    224,
+    189,
+    104,
+    124,
+    31,
+    22,
+    106,
+    308,
+    132,
+    257,
+    74,
+    201,
+    65,
+    2,
+    118,
+    206,
+    254,
+    3,
+    240,
+    293,
+    49,
+    126,
+    20,
+    161,
+    226,
+    9,
+    287,
+    127,
+    164,
+    227,
+    200,
+    159,
+    286,
+    149,
+    296,
+    110,
+    58,
+    23,
+    288,
+    216,
+    249,
+    264,
+    163,
+    297,
+    247,
+    172,
+    88,
+    91,
+    82,
+    145,
+    187,
+    43,
+    73,
+    234,
+    284,
+    47,
+    86,
+    267,
+    173,
+    19,
+    217,
+    146,
+    94,
+    262,
+    93,
+    101,
+    4,
+    192,
+    190,
+    243,
+    7,
+    61,
+    117,
+    10,
+    147,
+    96,
+    245,
+    119,
+    171,
+    299,
+    295,
+    311,
+    251,
+    40,
+    193,
+    169,
+    6,
+    26,
+    98,
+    230,
+    183,
+    160,
+    294,
+    181,
+    194,
+    268,
+    196,
+    225,
+    235,
+    304,
+    84,
+    120,
+    204,
+    265,
+    5,
+    259,
+    122,
+    116,
+    305,
+    18,
+    218,
+    72,
+    177,
+    27,
+    156,
+    140,
+    128,
+    261
+   ],
+   "dealt": 8
+  },
+  "legs": [
+   {
+    "roundId": "<uuid-1>",
+    "seq": 0,
+    "kind": "bet",
+    "handNo": 0,
+    "stakeUsd": "10.00",
+    "status": "settled",
+    "paid": true,
+    "payoutUsd": "0.00"
+   },
+   {
+    "roundId": "<uuid-3>",
+    "seq": 1,
+    "kind": "split",
+    "handNo": 1,
+    "stakeUsd": "10.00",
+    "status": "settled",
+    "paid": true,
+    "payoutUsd": "20.00"
+   },
+   {
+    "roundId": "<uuid-4>",
+    "seq": 2,
+    "kind": "double",
+    "handNo": 0,
+    "stakeUsd": "10.00",
+    "status": "settled",
+    "paid": true,
+    "payoutUsd": "0.00"
+   }
+  ],
+  "actions": [
+   {
+    "seq": 0,
+    "kind": "split",
+    "handNo": 0,
+    "actor": "player",
+    "status": "applied",
+    "legSeq": 1
+   },
+   {
+    "seq": 1,
+    "kind": "double",
+    "handNo": 0,
+    "actor": "player",
+    "status": "applied",
+    "legSeq": 2
+   },
+   {
+    "seq": 2,
+    "kind": "stand",
+    "handNo": 1,
+    "actor": "player",
+    "status": "applied",
+    "legSeq": null
+   }
+  ],
+  "cards": [
+   {
+    "i": 0,
+    "to": "player",
+    "handNo": 0,
+    "rank": "8",
+    "suit": "S",
+    "pos": 0
+   },
+   {
+    "i": 1,
+    "to": "dealer",
+    "handNo": null,
+    "rank": "Q",
+    "suit": "C",
+    "pos": 1
+   },
+   {
+    "i": 2,
+    "to": "player",
+    "handNo": 0,
+    "rank": "8",
+    "suit": "D",
+    "pos": 2
+   },
+   {
+    "i": 3,
+    "to": "dealer",
+    "handNo": null,
+    "rank": "6",
+    "suit": "D",
+    "pos": 3
+   },
+   {
+    "i": 4,
+    "to": "player",
+    "handNo": 0,
+    "rank": "5",
+    "suit": "H",
+    "pos": 4
+   },
+   {
+    "i": 5,
+    "to": "player",
+    "handNo": 0,
+    "rank": "9",
+    "suit": "S",
+    "pos": 5
+   },
+   {
+    "i": 6,
+    "to": "player",
+    "handNo": 1,
+    "rank": "9",
+    "suit": "H",
+    "pos": 6
+   },
+   {
+    "i": 7,
+    "to": "dealer",
+    "handNo": null,
+    "rank": "K",
+    "suit": "D",
+    "pos": 7
+   }
+  ],
+  "dealer": {
+   "cards": [
+    {
+     "rank": "Q",
+     "suit": "C"
+    },
+    {
+     "rank": "6",
+     "suit": "D"
+    },
+    {
+     "rank": "K",
+     "suit": "D"
+    }
+   ],
+   "total": 26,
+   "blackjack": false
+  },
+  "hands": [
+   {
+    "handNo": 0,
+    "total": 22,
+    "doubled": true,
+    "result": "lose",
+    "returnBps": 0,
+    "doubleReturnBps": 0,
+    "bonus": null
+   },
+   {
+    "handNo": 1,
+    "total": 17,
+    "doubled": false,
+    "result": "win",
+    "returnBps": 20000,
+    "doubleReturnBps": null,
+    "bonus": null
+   }
+  ],
+  "insurance": {
+   "offered": false,
+   "taken": null,
+   "result": null
+  },
+  "paid": true,
+  "totalStakeUsd": "30.00",
+  "totalPayoutUsd": "20.00"
+ },
+ "mines": null,
+ "threeCardPoker": null,
+ "held": null,
+ "table": null,
+ "hand": {
+  "handId": "<uuid-2>",
+  "legs": [
+   {
+    "roundId": "<uuid-1>",
+    "legKind": "bet",
+    "legSeq": 0,
+    "handNo": 0,
+    "stakeUsd": "10.00",
+    "payoutUsd": "0.00",
+    "multiplierBps": 0
+   },
+   {
+    "roundId": "<uuid-3>",
+    "legKind": "split",
+    "legSeq": 1,
+    "handNo": 1,
+    "stakeUsd": "10.00",
+    "payoutUsd": "20.00",
+    "multiplierBps": 20000
+   },
+   {
+    "roundId": "<uuid-4>",
+    "legKind": "double",
+    "legSeq": 2,
+    "handNo": 0,
+    "stakeUsd": "10.00",
+    "payoutUsd": "0.00",
+    "multiplierBps": 0
+   }
+  ],
+  "opening": {
+   "phase": "player",
+   "dealer": {
+    "cards": [
+     {
+      "rank": "Q",
+      "suit": "C"
+     },
+     {
+      "hidden": true
+     }
+    ],
+    "total": 10,
+    "soft": false,
+    "blackjack": null
+   },
+   "hands": [
+    {
+     "handNo": 0,
+     "cards": [
+      {
+       "rank": "8",
+       "suit": "S"
+      },
+      {
+       "rank": "8",
+       "suit": "D"
+      }
+     ],
+     "total": 16,
+     "soft": false,
+     "stakeUsd": "10.00",
+     "doubled": false,
+     "fromSplit": false,
+     "splitAces": false,
+     "state": "active",
+     "result": null,
+     "bonus": null,
+     "payoutUsd": null
+    }
+   ],
+   "activeHandNo": 0,
+   "switched": null,
+   "insurance": {
+    "offered": false,
+    "taken": null,
+    "stakeUsd": null,
+    "result": null
+   },
+   "totals": {
+    "stakedUsd": "10.00",
+    "payoutUsd": null,
+    "multiplierBps": null
+   }
+  },
+  "actions": [
+   {
+    "seq": 0,
+    "kind": "split",
+    "actor": "player",
+    "detail": {
+     "handNo": 0,
+     "legSeq": 1,
+     "frame": {
+      "phase": "player",
+      "dealer": {
+       "cards": [
+        {
+         "rank": "Q",
+         "suit": "C"
+        },
+        {
+         "hidden": true
+        }
+       ],
+       "total": 10,
+       "soft": false,
+       "blackjack": null
+      },
+      "hands": [
+       {
+        "handNo": 0,
+        "cards": [
+         {
+          "rank": "8",
+          "suit": "S"
+         },
+         {
+          "rank": "5",
+          "suit": "H"
+         }
+        ],
+        "total": 13,
+        "soft": false,
+        "stakeUsd": "10.00",
+        "doubled": false,
+        "fromSplit": true,
+        "splitAces": false,
+        "state": "active",
+        "result": null,
+        "bonus": null,
+        "payoutUsd": null
+       },
+       {
+        "handNo": 1,
+        "cards": [
+         {
+          "rank": "8",
+          "suit": "D"
+         }
+        ],
+        "total": 8,
+        "soft": false,
+        "stakeUsd": "10.00",
+        "doubled": false,
+        "fromSplit": true,
+        "splitAces": false,
+        "state": "waiting",
+        "result": null,
+        "bonus": null,
+        "payoutUsd": null
+       }
+      ],
+      "activeHandNo": 0,
+      "switched": null,
+      "insurance": {
+       "offered": false,
+       "taken": null,
+       "stakeUsd": null,
+       "result": null
+      },
+      "totals": {
+       "stakedUsd": "20.00",
+       "payoutUsd": null,
+       "multiplierBps": null
+      }
+     }
+    }
+   },
+   {
+    "seq": 1,
+    "kind": "double",
+    "actor": "player",
+    "detail": {
+     "handNo": 0,
+     "legSeq": 2,
+     "frame": {
+      "phase": "player",
+      "dealer": {
+       "cards": [
+        {
+         "rank": "Q",
+         "suit": "C"
+        },
+        {
+         "hidden": true
+        }
+       ],
+       "total": 10,
+       "soft": false,
+       "blackjack": null
+      },
+      "hands": [
+       {
+        "handNo": 0,
+        "cards": [
+         {
+          "rank": "8",
+          "suit": "S"
+         },
+         {
+          "rank": "5",
+          "suit": "H"
+         },
+         {
+          "rank": "9",
+          "suit": "S"
+         }
+        ],
+        "total": 22,
+        "soft": false,
+        "stakeUsd": "20.00",
+        "doubled": true,
+        "fromSplit": true,
+        "splitAces": false,
+        "state": "bust",
+        "result": null,
+        "bonus": null,
+        "payoutUsd": null
+       },
+       {
+        "handNo": 1,
+        "cards": [
+         {
+          "rank": "8",
+          "suit": "D"
+         },
+         {
+          "rank": "9",
+          "suit": "H"
+         }
+        ],
+        "total": 17,
+        "soft": false,
+        "stakeUsd": "10.00",
+        "doubled": false,
+        "fromSplit": true,
+        "splitAces": false,
+        "state": "active",
+        "result": null,
+        "bonus": null,
+        "payoutUsd": null
+       }
+      ],
+      "activeHandNo": 1,
+      "switched": null,
+      "insurance": {
+       "offered": false,
+       "taken": null,
+       "stakeUsd": null,
+       "result": null
+      },
+      "totals": {
+       "stakedUsd": "30.00",
+       "payoutUsd": null,
+       "multiplierBps": null
+      }
+     }
+    }
+   },
+   {
+    "seq": 2,
+    "kind": "stand",
+    "actor": "player",
+    "detail": {
+     "handNo": 1,
+     "legSeq": null,
+     "frame": {
+      "phase": null,
+      "dealer": {
+       "cards": [
+        {
+         "rank": "Q",
+         "suit": "C"
+        },
+        {
+         "rank": "6",
+         "suit": "D"
+        },
+        {
+         "rank": "K",
+         "suit": "D"
+        }
+       ],
+       "total": 26,
+       "soft": false,
+       "blackjack": false
+      },
+      "hands": [
+       {
+        "handNo": 0,
+        "cards": [
+         {
+          "rank": "8",
+          "suit": "S"
+         },
+         {
+          "rank": "5",
+          "suit": "H"
+         },
+         {
+          "rank": "9",
+          "suit": "S"
+         }
+        ],
+        "total": 22,
+        "soft": false,
+        "stakeUsd": "20.00",
+        "doubled": true,
+        "fromSplit": true,
+        "splitAces": false,
+        "state": "bust",
+        "result": "lose",
+        "bonus": null,
+        "payoutUsd": "0.00"
+       },
+       {
+        "handNo": 1,
+        "cards": [
+         {
+          "rank": "8",
+          "suit": "D"
+         },
+         {
+          "rank": "9",
+          "suit": "H"
+         }
+        ],
+        "total": 17,
+        "soft": false,
+        "stakeUsd": "10.00",
+        "doubled": false,
+        "fromSplit": true,
+        "splitAces": false,
+        "state": "stood",
+        "result": "win",
+        "bonus": null,
+        "payoutUsd": "20.00"
+       }
+      ],
+      "activeHandNo": null,
+      "switched": null,
+      "insurance": {
+       "offered": false,
+       "taken": null,
+       "stakeUsd": null,
+       "result": null
+      },
+      "totals": {
+       "stakedUsd": "30.00",
+       "payoutUsd": "20.00",
+       "multiplierBps": 6666
+      }
+     }
+    }
+   }
+  ]
+ },
+ "discountUsd": "0.00"
+}

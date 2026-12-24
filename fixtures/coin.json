@@ -1,0 +1,37 @@
+{
+ "gameId": "originals-coin",
+ "status": "settled",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "442a6117d13b9f1a617ffea326a2384c62d50831157652d52b0ed6df6963dc35",
+ "serverSeed": "coin-vector-0-0",
+ "clientSeed": "vector-client",
+ "nonce": 0,
+ "multiplierBps": 19800,
+ "win": true,
+ "ticket": 1,
+ "payoutUsd": "19.80",
+ "originals": {
+  "gameId": "originals-coin",
+  "houseEdgeBps": 100,
+  "stakeUsd": "10.00",
+  "configVersion": 1,
+  "params": {
+   "bet": {
+    "coins": 1,
+    "minMatches": 1,
+    "side": "heads"
+   },
+   "result": {
+    "coins": 1,
+    "minMatches": 1,
+    "side": "heads",
+    "flips": [
+     "heads"
+    ],
+    "matches": 1,
+    "win": true
+   }
+  }
+ },
+ "roundId": "test-coin"
+}

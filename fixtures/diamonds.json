@@ -1,0 +1,34 @@
+{
+ "gameId": "originals-diamonds",
+ "status": "settled",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "e87bf6cbf83be98e1f8b07242dee800a4afdcd9134d093281a996d8f71da1ea9",
+ "serverSeed": "diamonds-vector-0-5686",
+ "clientSeed": "vector-client",
+ "nonce": 0,
+ "multiplierBps": 500000,
+ "win": true,
+ "ticket": 16806,
+ "payoutUsd": "500.00",
+ "originals": {
+  "gameId": "originals-diamonds",
+  "houseEdgeBps": 108,
+  "stakeUsd": "10.00",
+  "configVersion": 1,
+  "params": {
+   "bet": {},
+   "result": {
+    "gems": [
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    "class": "five",
+    "multiplierBps": 500000
+   }
+  }
+ },
+ "roundId": "test-diamonds"
+}

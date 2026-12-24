@@ -1,0 +1,472 @@
+{
+ "roundId": "test-hilo",
+ "gameId": "originals-hilo",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "33a6abe7e8aceb79db0b4c8136ac59aa66066fde5f9b50894a5aa49bbd0690ca",
+ "serverSeed": "f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2f1e2",
+ "clientSeed": "replay-hilo-5",
+ "nonce": 0,
+ "boxVersion": null,
+ "dice": null,
+ "plinko": null,
+ "crash": null,
+ "itemId": null,
+ "ticket": null,
+ "bucket": null,
+ "status": "settled",
+ "cursorEnd": 20,
+ "multiplierBps": 18308,
+ "win": true,
+ "payoutUsd": "18.30",
+ "originals": {
+  "gameId": "originals-hilo",
+  "houseEdgeBps": 100,
+  "stakeUsd": "10.00",
+  "configVersion": 1,
+  "params": {
+   "maxCards": 200,
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  }
+ },
+ "blackjack": null,
+ "mines": null,
+ "threeCardPoker": null,
+ "held": {
+  "gameId": "originals-hilo",
+  "roundId": "<uuid-2>",
+  "status": "settled",
+  "settleReason": "player",
+  "rules": {
+   "maxCards": 200,
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  },
+  "setup": {},
+  "houseEdgeBps": 100,
+  "maxPayoutUsd": "10000.00",
+  "actions": [
+   {
+    "seq": 0,
+    "kind": "skip",
+    "detail": null,
+    "actor": "player"
+   },
+   {
+    "seq": 1,
+    "kind": "step",
+    "detail": {
+     "guess": "lower-or-same"
+    },
+    "actor": "player"
+   },
+   {
+    "seq": 2,
+    "kind": "step",
+    "detail": {
+     "guess": "lower-or-same"
+    },
+    "actor": "player"
+   },
+   {
+    "seq": 3,
+    "kind": "step",
+    "detail": {
+     "guess": "higher"
+    },
+    "actor": "player"
+   },
+   {
+    "seq": 4,
+    "kind": "cashout",
+    "detail": null,
+    "actor": "player"
+   }
+  ],
+  "view": {
+   "cards": [
+    {
+     "card": 14,
+     "rank": 2,
+     "suit": 1
+    },
+    {
+     "card": 23,
+     "rank": 11,
+     "suit": 1
+    },
+    {
+     "card": 21,
+     "rank": 9,
+     "suit": 1
+    },
+    {
+     "card": 39,
+     "rank": 1,
+     "suit": 3
+    },
+    {
+     "card": 10,
+     "rank": 11,
+     "suit": 0
+    }
+   ],
+   "guesses": [
+    {
+     "guess": "lower-or-same",
+     "wins": 11,
+     "correct": true
+    },
+    {
+     "guess": "lower-or-same",
+     "wins": 9,
+     "correct": true
+    },
+    {
+     "guess": "higher",
+     "wins": 12,
+     "correct": true
+    }
+   ],
+   "cardsDrawn": 5,
+   "maxCards": 200
+  },
+  "result": "cashout",
+  "multiplierBps": 18308,
+  "capped": false,
+  "paid": true,
+  "stakeUsd": "10.00",
+  "payoutUsd": "18.30",
+  "cursorEnd": 20,
+  "frames": [
+   {
+    "actionSeq": null,
+    "actionKind": null,
+    "steps": 0,
+    "current": null,
+    "next": {
+     "higher-or-same": {
+      "multiplierBps": 10725,
+      "payoutUsd": "10.72",
+      "capped": false,
+      "chanceBps": 9230
+     },
+     "lower-or-same": {
+      "multiplierBps": 64350,
+      "payoutUsd": "64.35",
+      "capped": false,
+      "chanceBps": 1538
+     }
+    },
+    "capReachedAtStep": null,
+    "view": {
+     "cards": [
+      {
+       "card": 14,
+       "rank": 2,
+       "suit": 1
+      }
+     ],
+     "guesses": [],
+     "cardsDrawn": 1,
+     "maxCards": 200
+    },
+    "result": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 0,
+    "actionKind": "skip",
+    "steps": 0,
+    "current": null,
+    "next": {
+     "higher-or-same": {
+      "multiplierBps": 42900,
+      "payoutUsd": "42.90",
+      "capped": false,
+      "chanceBps": 2307
+     },
+     "lower-or-same": {
+      "multiplierBps": 11700,
+      "payoutUsd": "11.70",
+      "capped": false,
+      "chanceBps": 8461
+     }
+    },
+    "capReachedAtStep": null,
+    "view": {
+     "cards": [
+      {
+       "card": 14,
+       "rank": 2,
+       "suit": 1
+      },
+      {
+       "card": 23,
+       "rank": 11,
+       "suit": 1
+      }
+     ],
+     "guesses": [],
+     "cardsDrawn": 2,
+     "maxCards": 200
+    },
+    "result": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 1,
+    "actionKind": "step",
+    "steps": 1,
+    "current": {
+     "multiplierBps": 11700,
+     "payoutUsd": "11.70"
+    },
+    "next": {
+     "higher-or-same": {
+      "multiplierBps": 30420,
+      "payoutUsd": "30.42",
+      "capped": false,
+      "chanceBps": 3846
+     },
+     "lower-or-same": {
+      "multiplierBps": 16900,
+      "payoutUsd": "16.90",
+      "capped": false,
+      "chanceBps": 6923
+     }
+    },
+    "capReachedAtStep": null,
+    "view": {
+     "cards": [
+      {
+       "card": 14,
+       "rank": 2,
+       "suit": 1
+      },
+      {
+       "card": 23,
+       "rank": 11,
+       "suit": 1
+      },
+      {
+       "card": 21,
+       "rank": 9,
+       "suit": 1
+      }
+     ],
+     "guesses": [
+      {
+       "guess": "lower-or-same",
+       "wins": 11,
+       "correct": true
+      }
+     ],
+     "cardsDrawn": 3,
+     "maxCards": 200
+    },
+    "result": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 2,
+    "actionKind": "step",
+    "steps": 2,
+    "current": {
+     "multiplierBps": 16900,
+     "payoutUsd": "16.90"
+    },
+    "next": {
+     "higher": {
+      "multiplierBps": 18308,
+      "payoutUsd": "18.30",
+      "capped": false,
+      "chanceBps": 9230
+     },
+     "same": {
+      "multiplierBps": 219700,
+      "payoutUsd": "219.70",
+      "capped": false,
+      "chanceBps": 769
+     }
+    },
+    "capReachedAtStep": null,
+    "view": {
+     "cards": [
+      {
+       "card": 14,
+       "rank": 2,
+       "suit": 1
+      },
+      {
+       "card": 23,
+       "rank": 11,
+       "suit": 1
+      },
+      {
+       "card": 21,
+       "rank": 9,
+       "suit": 1
+      },
+      {
+       "card": 39,
+       "rank": 1,
+       "suit": 3
+      }
+     ],
+     "guesses": [
+      {
+       "guess": "lower-or-same",
+       "wins": 11,
+       "correct": true
+      },
+      {
+       "guess": "lower-or-same",
+       "wins": 9,
+       "correct": true
+      }
+     ],
+     "cardsDrawn": 4,
+     "maxCards": 200
+    },
+    "result": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 3,
+    "actionKind": "step",
+    "steps": 3,
+    "current": {
+     "multiplierBps": 18308,
+     "payoutUsd": "18.30"
+    },
+    "next": {
+     "higher-or-same": {
+      "multiplierBps": 79336,
+      "payoutUsd": "79.33",
+      "capped": false,
+      "chanceBps": 2307
+     },
+     "lower-or-same": {
+      "multiplierBps": 21637,
+      "payoutUsd": "21.63",
+      "capped": false,
+      "chanceBps": 8461
+     }
+    },
+    "capReachedAtStep": null,
+    "view": {
+     "cards": [
+      {
+       "card": 14,
+       "rank": 2,
+       "suit": 1
+      },
+      {
+       "card": 23,
+       "rank": 11,
+       "suit": 1
+      },
+      {
+       "card": 21,
+       "rank": 9,
+       "suit": 1
+      },
+      {
+       "card": 39,
+       "rank": 1,
+       "suit": 3
+      },
+      {
+       "card": 10,
+       "rank": 11,
+       "suit": 0
+      }
+     ],
+     "guesses": [
+      {
+       "guess": "lower-or-same",
+       "wins": 11,
+       "correct": true
+      },
+      {
+       "guess": "lower-or-same",
+       "wins": 9,
+       "correct": true
+      },
+      {
+       "guess": "higher",
+       "wins": 12,
+       "correct": true
+      }
+     ],
+     "cardsDrawn": 5,
+     "maxCards": 200
+    },
+    "result": null,
+    "payoutUsd": null
+   },
+   {
+    "actionSeq": 4,
+    "actionKind": "cashout",
+    "steps": 3,
+    "current": null,
+    "next": null,
+    "capReachedAtStep": null,
+    "view": {
+     "cards": [
+      {
+       "card": 14,
+       "rank": 2,
+       "suit": 1
+      },
+      {
+       "card": 23,
+       "rank": 11,
+       "suit": 1
+      },
+      {
+       "card": 21,
+       "rank": 9,
+       "suit": 1
+      },
+      {
+       "card": 39,
+       "rank": 1,
+       "suit": 3
+      },
+      {
+       "card": 10,
+       "rank": 11,
+       "suit": 0
+      }
+     ],
+     "guesses": [
+      {
+       "guess": "lower-or-same",
+       "wins": 11,
+       "correct": true
+      },
+      {
+       "guess": "lower-or-same",
+       "wins": 9,
+       "correct": true
+      },
+      {
+       "guess": "higher",
+       "wins": 12,
+       "correct": true
+      }
+     ],
+     "cardsDrawn": 5,
+     "maxCards": 200
+    },
+    "result": "cashout",
+    "payoutUsd": "18.30"
+   }
+  ]
+ },
+ "table": null,
+ "hand": null,
+ "discountUsd": "0.00"
+}

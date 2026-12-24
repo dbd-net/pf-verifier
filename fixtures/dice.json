@@ -1,0 +1,38 @@
+{
+ "roundId": "test-dice",
+ "gameId": "originals-dice",
+ "status": "settled",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "da74e9c0f5432ac713460b335023059f501d29f8ce51cfcd7e4df2a35c1e5b5d",
+ "serverSeed": "c0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffee1234",
+ "clientSeed": "golden-dice",
+ "nonce": 0,
+ "cursorEnd": 4,
+ "ticket": 283496,
+ "win": true,
+ "bucket": null,
+ "multiplierBps": 19800,
+ "payoutUsd": "1.98",
+ "crash": null,
+ "originals": {
+  "gameId": "originals-dice",
+  "houseEdgeBps": 100,
+  "stakeUsd": "1.00",
+  "configVersion": 1,
+  "params": {
+   "direction": "under",
+   "target": 500000
+  }
+ },
+ "blackjack": null,
+ "mines": null,
+ "threeCardPoker": null,
+ "held": null,
+ "table": null,
+ "hand": null,
+ "boxVersion": null,
+ "dice": null,
+ "plinko": null,
+ "itemId": null,
+ "discountUsd": "0.00"
+}
