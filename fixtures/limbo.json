@@ -1,0 +1,44 @@
+{
+ "roundId": "test-limbo",
+ "gameId": "originals-limbo",
+ "status": "settled",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "da74e9c0f5432ac713460b335023059f501d29f8ce51cfcd7e4df2a35c1e5b5d",
+ "serverSeed": "c0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffee1234",
+ "clientSeed": "ic3",
+ "nonce": 0,
+ "cursorEnd": 4,
+ "ticket": 1220619093,
+ "win": true,
+ "bucket": null,
+ "multiplierBps": 20000,
+ "payoutUsd": "5.00",
+ "crash": null,
+ "originals": {
+  "gameId": "originals-limbo",
+  "houseEdgeBps": 100,
+  "stakeUsd": "2.50",
+  "configVersion": 1,
+  "params": {
+   "bet": {
+    "targetHundredths": 200
+   },
+   "result": {
+    "win": true,
+    "resultHundredths": 348,
+    "targetHundredths": 200
+   }
+  }
+ },
+ "blackjack": null,
+ "mines": null,
+ "threeCardPoker": null,
+ "held": null,
+ "table": null,
+ "hand": null,
+ "boxVersion": null,
+ "dice": null,
+ "plinko": null,
+ "itemId": null,
+ "discountUsd": "0.00"
+}

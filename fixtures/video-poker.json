@@ -1,0 +1,176 @@
+{
+ "gameId": "originals-video-poker",
+ "status": "settled",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "53ff9e16b6f0be81e024102ad8dfa6ab04c862c01261192d3b8963bada941a27",
+ "serverSeed": "video-poker-vector-4",
+ "clientSeed": "vector-client",
+ "nonce": 1,
+ "multiplierBps": 10000,
+ "win": false,
+ "payoutUsd": "1.00",
+ "cursorEnd": 204,
+ "originals": {
+  "gameId": "originals-video-poker",
+  "houseEdgeBps": 46,
+  "stakeUsd": "1.00",
+  "configVersion": 1,
+  "params": {
+   "paytable": "jacks-or-better-9-6",
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  }
+ },
+ "held": {
+  "gameId": "originals-video-poker",
+  "roundId": "test-video-poker",
+  "status": "settled",
+  "settleReason": "player",
+  "rules": {
+   "paytable": "jacks-or-better-9-6",
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  },
+  "setup": {},
+  "houseEdgeBps": 46,
+  "maxPayoutUsd": "10000.00",
+  "actions": [
+   {
+    "seq": 0,
+    "kind": "draw",
+    "detail": {
+     "hold": [
+      2,
+      4
+     ]
+    },
+    "actor": "player"
+   }
+  ],
+  "view": {
+   "hand": [
+    {
+     "card": 5,
+     "rank": 6,
+     "suit": 0
+    },
+    {
+     "card": 7,
+     "rank": 8,
+     "suit": 0
+    },
+    {
+     "card": 38,
+     "rank": 13,
+     "suit": 2
+    },
+    {
+     "card": 41,
+     "rank": 3,
+     "suit": 3
+    },
+    {
+     "card": 12,
+     "rank": 13,
+     "suit": 0
+    }
+   ],
+   "handClass": "jacks-or-better",
+   "hold": [
+    2,
+    4
+   ],
+   "final": [
+    {
+     "card": 28,
+     "rank": 3,
+     "suit": 2
+    },
+    {
+     "card": 17,
+     "rank": 5,
+     "suit": 1
+    },
+    {
+     "card": 38,
+     "rank": 13,
+     "suit": 2
+    },
+    {
+     "card": 24,
+     "rank": 12,
+     "suit": 1
+    },
+    {
+     "card": 12,
+     "rank": 13,
+     "suit": 0
+    }
+   ],
+   "finalClass": "jacks-or-better",
+   "deck": [
+    5,
+    7,
+    38,
+    41,
+    12,
+    28,
+    17,
+    24,
+    22,
+    13,
+    23,
+    50,
+    26,
+    16,
+    40,
+    2,
+    47,
+    35,
+    33,
+    39,
+    31,
+    37,
+    1,
+    8,
+    27,
+    11,
+    19,
+    25,
+    18,
+    10,
+    36,
+    15,
+    29,
+    32,
+    44,
+    42,
+    6,
+    34,
+    9,
+    43,
+    0,
+    3,
+    20,
+    49,
+    4,
+    46,
+    51,
+    14,
+    48,
+    21,
+    45,
+    30
+   ]
+  },
+  "result": "settled",
+  "multiplierBps": 10000,
+  "capped": false,
+  "paid": true,
+  "cursorEnd": 204,
+  "stakeUsd": "1.00",
+  "payoutUsd": "1.00",
+  "frames": null
+ },
+ "roundId": "test-video-poker"
+}

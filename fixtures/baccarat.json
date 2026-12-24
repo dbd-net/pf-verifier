@@ -1,0 +1,94 @@
+{
+ "roundId": "test-baccarat",
+ "gameId": "originals-baccarat",
+ "status": "settled",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "da74e9c0f5432ac713460b335023059f501d29f8ce51cfcd7e4df2a35c1e5b5d",
+ "serverSeed": "c0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffee1234",
+ "clientSeed": "golden-baccarat-1",
+ "nonce": 0,
+ "cursorEnd": 1660,
+ "ticket": 64,
+ "win": true,
+ "bucket": null,
+ "multiplierBps": 20000,
+ "payoutUsd": "2.00",
+ "crash": null,
+ "originals": {
+  "gameId": "originals-baccarat",
+  "houseEdgeBps": 106,
+  "stakeUsd": "1.00",
+  "configVersion": 1,
+  "params": {
+   "layout": "punto-banco-8d"
+  }
+ },
+ "blackjack": null,
+ "mines": null,
+ "threeCardPoker": null,
+ "held": null,
+ "table": {
+  "gameId": "originals-baccarat",
+  "layout": "punto-banco-8d",
+  "limits": {
+   "minSpotStakeUsd": "0.10",
+   "maxRoundStakeUsd": "1000.00",
+   "maxPayoutUsd": "10000.00"
+  },
+  "result": {
+   "shoe": {
+    "dealt": 5,
+    "decks": 8
+   },
+   "banker": {
+    "cards": [
+     {
+      "rank": "J",
+      "suit": "D"
+     },
+     {
+      "rank": "A",
+      "suit": "S"
+     },
+     {
+      "rank": "3",
+      "suit": "S"
+     }
+    ],
+    "total": 4
+   },
+   "player": {
+    "cards": [
+     {
+      "rank": "J",
+      "suit": "H"
+     },
+     {
+      "rank": "6",
+      "suit": "C"
+     }
+    ],
+    "total": 6
+   },
+   "winner": "player",
+   "natural": false
+  },
+  "spots": [
+   {
+    "spot": "player",
+    "stakeUsd": "1.00",
+    "won": true,
+    "returnUsd": "2.00"
+   }
+  ],
+  "totalStakeUsd": "1.00",
+  "worstCaseUsd": "2.00",
+  "totalReturnUsd": "2.00"
+ },
+ "hand": null,
+ "boxVersion": null,
+ "dice": null,
+ "plinko": null,
+ "itemId": null,
+ "discountUsd": "0.00"
+}

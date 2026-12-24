@@ -1,0 +1,205 @@
+{
+ "roundId": "test-three-card-poker",
+ "gameId": "originals-three-card-poker",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "da74e9c0f5432ac713460b335023059f501d29f8ce51cfcd7e4df2a35c1e5b5d",
+ "serverSeed": "c0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffeec0ffee1234",
+ "clientSeed": "golden-three-card-poker",
+ "nonce": 0,
+ "boxVersion": null,
+ "dice": null,
+ "plinko": null,
+ "crash": null,
+ "itemId": null,
+ "ticket": null,
+ "bucket": null,
+ "status": "settled",
+ "cursorEnd": 204,
+ "multiplierBps": 16000,
+ "win": true,
+ "payoutUsd": "4.00",
+ "originals": {
+  "gameId": "originals-three-card-poker",
+  "houseEdgeBps": 337,
+  "stakeUsd": "1.00",
+  "configVersion": 1,
+  "params": {
+   "paytable": "ante-bonus-1-4-5-pair-plus-40-30-6-4-1",
+   "maxPairPlusCents": 10000,
+   "minPairPlusCents": 10,
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  }
+ },
+ "blackjack": null,
+ "mines": null,
+ "threeCardPoker": {
+  "roundId": "<uuid-2>",
+  "status": "settled",
+  "settleReason": "player",
+  "rules": {
+   "paytable": "ante-bonus-1-4-5-pair-plus-40-30-6-4-1",
+   "maxPairPlusCents": 10000,
+   "minPairPlusCents": 10,
+   "idleSettleSeconds": 1800,
+   "maxHandAgeSeconds": 7200
+  },
+  "anteUsd": "1.00",
+  "pairPlusUsd": "0.50",
+  "maxPayoutUsd": "10000.00",
+  "deck": {
+   "decks": 1,
+   "order": [
+    45,
+    28,
+    11,
+    10,
+    24,
+    44,
+    50,
+    15,
+    14,
+    36,
+    51,
+    25,
+    4,
+    37,
+    30,
+    41,
+    5,
+    43,
+    39,
+    0,
+    40,
+    3,
+    18,
+    7,
+    16,
+    21,
+    29,
+    42,
+    26,
+    47,
+    31,
+    27,
+    2,
+    22,
+    32,
+    33,
+    38,
+    34,
+    48,
+    17,
+    23,
+    49,
+    13,
+    12,
+    35,
+    20,
+    9,
+    46,
+    6,
+    8,
+    19,
+    1
+   ],
+   "dealt": 6
+  },
+  "actions": [
+   {
+    "seq": 0,
+    "kind": "play",
+    "actor": "player",
+    "status": "applied"
+   }
+  ],
+  "result": {
+   "player": {
+    "cards": [
+     {
+      "rank": "7",
+      "suit": "C"
+     },
+     {
+      "rank": "Q",
+      "suit": "S"
+     },
+     {
+      "rank": "Q",
+      "suit": "H"
+     }
+    ],
+    "hand": "pair"
+   },
+   "dealer": {
+    "cards": [
+     {
+      "rank": "3",
+      "suit": "D"
+     },
+     {
+      "rank": "J",
+      "suit": "S"
+     },
+     {
+      "rank": "6",
+      "suit": "C"
+     }
+    ],
+    "hand": "high-card",
+    "qualifies": false
+   },
+   "decision": "play",
+   "outcome": "no-qualify",
+   "legs": {
+    "ante": {
+     "stakeCents": 100,
+     "returnCents": 200
+    },
+    "play": {
+     "stakeCents": 100,
+     "returnCents": 100
+    },
+    "anteBonus": {
+     "stakeCents": 0,
+     "returnCents": 0
+    },
+    "pairPlus": {
+     "stakeCents": 50,
+     "returnCents": 100
+    }
+   },
+   "deck": {
+    "decks": 1,
+    "dealt": 6
+   }
+  },
+  "legs": [
+   {
+    "roundId": "<uuid-1>",
+    "seq": 0,
+    "kind": "bet",
+    "stakeUsd": "1.50",
+    "status": "settled",
+    "paid": true,
+    "payoutUsd": "3.00"
+   },
+   {
+    "roundId": "<uuid-3>",
+    "seq": 1,
+    "kind": "play",
+    "stakeUsd": "1.00",
+    "status": "settled",
+    "paid": true,
+    "payoutUsd": "1.00"
+   }
+  ],
+  "paid": true,
+  "totalStakeUsd": "2.50",
+  "totalPayoutUsd": "4.00"
+ },
+ "held": null,
+ "table": null,
+ "hand": null,
+ "discountUsd": "0.00"
+}

@@ -19,14 +19,42 @@
   dt { font-size: .875rem; color: var(--muted); margin-top: .5rem; }
   dd { margin: 0; font-family: ui-monospace, monospace; word-break: break-all; }
   .ok { color: var(--ok); } .bad { color: var(--bad); }
+  h2 { font-size: 1.125rem; margin: 0 0 .5rem; }
+  textarea { width: 100%; min-height: 6rem; padding: .5rem; font: .8125rem ui-monospace, monospace; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: .25rem; }
+  .verdict { font-size: 1.25rem; font-weight: 600; margin: 0 0 .5rem; color: var(--fg); }
+  .verdict.ok { color: var(--ok); } .verdict.bad { color: var(--bad); }
+  .text { font-family: system-ui, sans-serif; }
+  details { margin: 1rem 0; } summary { cursor: pointer; font-size: 1.125rem; font-weight: 600; }
   .ticket { font-size: 1.75rem; font-family: system-ui, sans-serif; }
 </style>
 </head>
 <body>
 <main>
   <h1>Provably fair verifier</h1>
-  <p>Check a happyending.com pack opening yourself. Paste the values from the round's proof page.
+  <p id="intro">Check a happyending.com pack opening or a Betcoin Originals round yourself.
      Everything runs in your browser: nothing you enter is sent anywhere.</p>
+
+  <section id="roundOut" hidden aria-live="polite">
+    <h2 id="roundTitle"></h2>
+    <p id="verdict" class="verdict"></p>
+    <p id="verdictText"></p>
+    <ul id="reasons"></ul>
+    <dl id="roundRows"></dl>
+  </section>
+
+  <details id="roundBox">
+    <summary>Betcoin Originals round</summary>
+    <form id="roundForm">
+      <p>The easy way is the link on the round's proof page. Or open "Raw proof (JSON)" there, copy all of it and paste it here.</p>
+      <label for="proof">Raw proof</label>
+      <textarea id="proof" name="proof" autocomplete="off" spellcheck="false" required></textarea>
+      <button type="submit">Verify round</button>
+    </form>
+  </details>
+
+  <details id="packBox" open>
+    <summary>happyending.com pack opening</summary>
+    <p>Paste the values from the round's proof page.</p>
 
   <form id="form">
     <label for="serverSeed">Server seed (revealed after you rotate your seed pair)</label>
@@ -50,8 +78,11 @@
     </dl>
     <p>The round's proof page on happyending.com shows which item's ticket range this ticket falls in.</p>
   </section>
+  </details>
 
-  <p>Read the code: <a href="https://github.com/dbd-net/pf-verifier/blob/main/verify.js">verify.js</a> (about 40 lines).
+  <p>Read the code: <a href="https://github.com/dbd-net/pf-verifier/blob/main/verify.js">verify.js</a> (packs, about 40 lines),
+     <a href="https://github.com/dbd-net/pf-verifier/blob/main/check.js">check.js</a> and
+     <a href="https://github.com/dbd-net/pf-verifier/blob/main/originals.js">originals.js</a> (Betcoin Originals).
      Prefer your own tools? The <a href="https://github.com/dbd-net/pf-verifier#check-it-with-any-tool">README</a>
      shows how to do the same check with any SHA-256 and HMAC calculator.</p>
 </main>
@@ -85,6 +116,76 @@
 
   form.addEventListener('submit', (event) => { event.preventDefault(); if (form.reportValidity()) verify() })
   if (form.checkValidity()) verify()
+
+  // ---- Betcoin Originals ----
+
+  const VERDICT = {
+    verified: ['ok', '✓ This round checks out', 'The seeds give exactly this result and this payout, and the server seed matches its hash. To be sure the seed was fixed before you played, compare the server seed hash below with the one the game showed you before the bet.'],
+    failed: ['bad', '✗ This round does not check out', ''],
+    locked: ['', 'Not ready to check yet', 'The server seed is still secret. In the game, open Fairness and choose Rotate seeds, then open the round\'s proof page again.'],
+    unsupported: ['', 'This page can\'t check this game', 'The proof page on the casino can check it for you.'],
+  }
+
+  // Barrel has one chain of seeds for everyone, not a seed pair per player.
+  const WAVE = {
+    verified: ['ok', '✓ This ride checks out', 'The wave closed exactly where its seed says, and the payout is right. The seed also leads back to the fingerprint that was published before the Bitcoin block was mined.'],
+    locked: ['', 'Not ready to check yet', 'The wave\'s seed is shown when the wave closes. Open the proof page again then.'],
+  }
+
+  function row(label, value, className = '') {
+    const dt = document.createElement('dt'), dd = document.createElement('dd')
+    dt.textContent = label
+    dd.textContent = value
+    dd.className = className
+    $('roundRows').append(dt, dd)
+  }
+
+  function show(title, [className, verdict, text], reasons = []) {
+    $('roundRows').replaceChildren()
+    $('roundTitle').textContent = title
+    $('verdict').textContent = verdict
+    $('verdict').className = `verdict ${className}`
+    $('verdictText').textContent = text
+    $('reasons').replaceChildren(...reasons.map((reason) => Object.assign(document.createElement('li'), { textContent: reason })))
+    $('roundOut').hidden = false
+  }
+
+  async function verifyRoundProof(read) {
+    // Loaded only when there is a round to check.
+    const { amounts, checkRound, describe, gameName, isProof, readLink } = await import('./check.js')
+    let proof
+    try { proof = await read(readLink) } catch { proof = null }
+    if (!isProof(proof)) return show('Betcoin Originals round', ['bad', 'That is not a round proof', 'Copy the whole link, or all of the raw proof, and try again.'])
+    const { kind, reasons } = await checkRound(proof)
+    const wave = proof.gameId === 'originals-barrel'
+    show(`${gameName(proof.gameId) ?? 'Unknown game'} round`, (wave && WAVE[kind]) || VERDICT[kind], reasons)
+    const happened = describe(proof)
+    const { bet, paid } = amounts(proof)
+    if (happened !== null) row('Result', happened, 'text')
+    if (typeof bet === 'string') row('Bet', `$${bet}`)
+    if (typeof paid === 'string') row('Paid back', `$${paid}`)
+    row(wave ? 'Fingerprint (published before the block was mined)' : 'Server seed hash (shown before you played)', proof.serverSeedHash)
+    if (proof.serverSeed !== null) row(wave ? 'Seed of this wave' : 'Server seed', proof.serverSeed)
+    row(wave ? 'Bitcoin block hash, mixed into every wave' : 'Client seed', proof.clientSeed)
+    row(wave ? 'Wave number' : 'Nonce (bet number on these seeds)', String(proof.nonce))
+    row('Round', proof.roundId)
+  }
+
+  $('roundForm').addEventListener('submit', (event) => {
+    event.preventDefault()
+    const text = $('proof').value
+    verifyRoundProof(() => JSON.parse(text)).then(() => $('roundOut').scrollIntoView({ block: 'nearest' }))
+  })
+  function fromLink() {
+    const packed = new URLSearchParams(location.hash.slice(1)).get('round')
+    if (packed === null) return
+    // Someone who came from a round only needs the round.
+    $('packBox').hidden = true
+    $('intro').textContent = 'Check a Betcoin Originals round yourself. Everything runs in your browser: nothing in the link is sent anywhere.'
+    verifyRoundProof((readLink) => readLink(packed))
+  }
+  addEventListener('hashchange', fromLink)
+  fromLink()
 </script>
 </body>
 </html>

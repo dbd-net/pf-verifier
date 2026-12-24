@@ -1,0 +1,50 @@
+{
+ "gameId": "originals-keno",
+ "status": "settled",
+ "algorithm": "hmac-sha256-stream-v1",
+ "serverSeedHash": "d96de000b56112fb833891fdfd6ca31b06c6d7ca5935a2d352e9c6dbe314b314",
+ "serverSeed": "keno-vector-0-1",
+ "clientSeed": "vector-client",
+ "nonce": 0,
+ "multiplierBps": 39600,
+ "win": true,
+ "ticket": 2701637,
+ "payoutUsd": "39.60",
+ "originals": {
+  "gameId": "originals-keno",
+  "houseEdgeBps": 93,
+  "stakeUsd": "10.00",
+  "configVersion": 1,
+  "params": {
+   "bet": {
+    "picks": [
+     1
+    ],
+    "risk": "classic"
+   },
+   "result": {
+    "picks": [
+     1
+    ],
+    "risk": "classic",
+    "drawn": [
+     9,
+     7,
+     14,
+     13,
+     17,
+     1,
+     20,
+     3,
+     22,
+     12
+    ],
+    "hits": [
+     1
+    ],
+    "multiplierBps": 39600
+   }
+  }
+ },
+ "roundId": "test-keno"
+}

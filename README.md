@@ -1,13 +1,38 @@
 # Provably fair verifier
 
-An independent, open-source page for checking happyending.com pack openings:
+An open-source page for checking happyending.com pack openings and Betcoin Originals rounds:
 **https://dbd-net.github.io/pf-verifier/**
 
 It runs entirely in your browser. It makes no network requests, loads no outside scripts, and
 values passed in the link ride in the `#fragment`, which browsers never send to a server.
-The whole algorithm is in [`verify.js`](verify.js).
+The code for packs is in [`verify.js`](verify.js). The code for Betcoin Originals is in
+[`check.js`](check.js) and [`originals.js`](originals.js).
 
-## What it checks
+## Betcoin Originals
+
+Open a finished round's proof page on the casino and choose the link to this page. The round travels
+inside the link. You can also paste the round's raw proof (JSON) into the page.
+
+Covered: Dice, Mines, Plinko, Limbo, Coin, Keno, Wheel, Diamonds, Hi-Lo, Video Poker, Chicken, Stairs,
+Doors, Roulette, Blackjack, Baccarat, Sic Bo, Three Card Poker and Barrel. Slots are checked on the
+casino's own proof page.
+
+What it checks:
+
+1. SHA-256 of the revealed server seed equals the server seed hash.
+2. The round is played again from the server seed, your client seed and the nonce. The cards, dice,
+   mines or multiplier must be the ones in the proof.
+3. The payout must be the one the game's rules give for that result.
+
+For Barrel, everyone rides the same wave. Its seed must lead back, hash by hash, to a fingerprint
+published before the Bitcoin block that is mixed in was mined.
+
+One thing only you can check: that the server seed hash is the one the game showed you **before** you
+played. Note it down, or take a screenshot, before you bet.
+
+`originals.js` is generated from the game engine's own round checks by `scripts/build-originals.mjs`.
+
+## happyending.com packs
 
 1. **The seed was fixed before you played.** SHA-256 of the revealed server seed (hashed as text)
    must equal the server seed hash you were shown before the spin.
